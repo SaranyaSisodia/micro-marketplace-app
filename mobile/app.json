@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "MarketPlace",
+    "slug": "micro-marketplace",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A1F36"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.marketplace"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1A1F36"
+      },
+      "package": "com.yourname.marketplace"
+    },
+    "plugins": ["expo-secure-store"]
+  }
+}
